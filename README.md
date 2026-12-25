@@ -55,6 +55,7 @@ Chip Huyen's AI Engineering runs alongside every phase.
  * [100 Days of Code Python](https://github.com/charlesfreeborn/100-Days-of-Python)
 * [CS50P Notes](https://github.com/charlesfreeborn/cs50Python)
 
+```
 ai-engineering/
 │
 ├── README.md
@@ -80,7 +81,18 @@ ai-engineering/
 │   ├── llms/
 │   └── experiments/
 │
+├── agents-MCP/
+│   ├── raw-agents-loop/
+│   ├── patterns/
+│   └── safety/
+
+── production/
+│   ├── evals/
+│   ├── LLMOps/
+│   └── Made-with-ML/
+
 ├── projects/
 │
 └── resources/
     └── learning-log.md
+```
